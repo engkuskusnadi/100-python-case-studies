@@ -50,6 +50,132 @@ The repository contains 100+ case studies organized into several learning catego
 
 ---
 
+
+## 🗂️ 100+ Python Case Study Titles
+
+The following case studies are arranged from **Beginner to Advanced / Pro** and grouped by category. Use them for programming practice, classroom activities, self-learning, or portfolio projects.
+
+### 🟢 Beginner — Dasar Python & Logika
+
+1. Kalkulator sederhana (tambah, kurang, kali, bagi)
+2. Konversi suhu (Celsius ↔ Fahrenheit ↔ Kelvin)
+3. Program cek bilangan ganjil/genap
+4. Program cek bilangan prima
+5. Menghitung faktorial suatu angka
+6. Deret Fibonacci
+7. Konversi mata uang sederhana (Rupiah ke Dollar)
+8. Aplikasi konversi satuan panjang/berat
+9. Program tebak angka (guessing game)
+10. Program hitung luas & keliling bangun datar
+11. Program hitung nilai rata-rata siswa
+12. Cek palindrome pada string
+13. Menghitung jumlah huruf vokal dalam kalimat
+14. Program pembalik string (reverse string)
+15. Konversi huruf besar-kecil (uppercase/lowercase)
+16. Simulasi mesin ATM sederhana
+17. Program absensi sederhana dengan input nama
+18. Kalkulator BMI (Body Mass Index)
+19. Program cek tahun kabisat
+20. Konversi angka ke huruf romawi
+21. Program pengurutan angka (bubble sort manual)
+22. Menghitung total belanja dengan diskon
+23. Simulasi antrian sederhana menggunakan list
+24. Program menampilkan pola bintang/segitiga
+25. Aplikasi to-do list sederhana berbasis console
+
+### 🟡 Intermediate — Struktur Data, OOP, File Handling
+
+1. Manajemen data mahasiswa menggunakan dictionary
+2. Program kasir sederhana dengan struk belanja
+3. Sistem login sederhana dengan validasi password
+4. Program manajemen stok barang toko
+5. Aplikasi buku telepon (contact book) dengan file CSV
+6. Program parkir kendaraan (hitung tarif berdasarkan jam)
+7. Simulasi perpustakaan (peminjaman & pengembalian buku)
+8. Program manajemen keuangan pribadi sederhana
+9. Sistem penilaian ujian otomatis (multiple choice)
+10. Program enkripsi & dekripsi pesan sederhana (Caesar Cipher)
+11. Membuat class "Mobil" dengan konsep OOP (atribut & metode)
+12. Sistem manajemen karyawan dengan OOP (gaji, jabatan)
+13. Program simulasi bank (setor, tarik, transfer) dengan class
+14. Membuat aplikasi kuis interaktif dari file JSON
+15. Program pencatat pengeluaran harian ke file teks
+16. Sistem reservasi tiket bioskop sederhana
+17. Program pencarian data dengan algoritma linear & binary search
+18. Simulasi permainan batu-gunting-kertas
+19. Program manajemen tugas (to-do list) dengan penyimpanan file
+20. Sistem informasi nilai siswa dengan grade otomatis
+21. Program konversi file CSV ke JSON dan sebaliknya
+22. Aplikasi pengingat jadwal (reminder) sederhana
+23. Program simulasi permainan tebak kata (hangman)
+24. Sistem antrian rumah sakit dengan prioritas
+25. Program pengelola inventaris gudang
+26. Membuat program kalkulator berbasis GUI (Tkinter)
+
+### 🟠 Upper-Intermediate — Data, API, Automasi
+
+1. Web scraping data berita dari suatu situs
+2. Program analisis data penjualan dengan Pandas
+3. Visualisasi data COVID-19 menggunakan Matplotlib
+4. Aplikasi cuaca real-time menggunakan API OpenWeather
+5. Program pengiriman email otomatis dengan Python
+6. Bot Telegram sederhana untuk auto-reply
+7. Program otomatisasi rename file massal
+8. Sistem crawling harga produk e-commerce
+9. Program konversi PDF ke Word/Excel otomatis
+10. Analisis sentimen komentar media sosial (sederhana)
+11. Program monitoring harga saham dengan API
+12. Aplikasi absensi wajah sederhana dengan OpenCV
+13. Program otomatisasi input data ke Google Sheets
+14. Sistem manajemen database MySQL dengan Python
+15. Program backup otomatis file/folder terjadwal
+16. Aplikasi pencatat keuangan dengan visualisasi grafik
+17. Program prediksi cuaca sederhana berbasis data historis
+18. Chatbot sederhana berbasis aturan (rule-based)
+19. Program deteksi plagiarisme sederhana antar teks
+20. Sistem rekomendasi produk sederhana (content-based)
+
+### 🔴 Advanced / Pro — Machine Learning, AI, Sistem Kompleks
+
+1. Prediksi harga rumah menggunakan regresi linear
+2. Klasifikasi email spam vs non-spam (Naive Bayes)
+3. Sistem rekomendasi film menggunakan collaborative filtering
+4. Deteksi penyakit diabetes dengan machine learning
+5. Analisis churn pelanggan menggunakan data historis
+6. Klasifikasi gambar sederhana dengan CNN (TensorFlow/Keras)
+7. Deteksi wajah & pengenalan wajah (face recognition)
+8. Sistem prediksi harga saham dengan LSTM
+9. Chatbot AI berbasis NLP (menggunakan spaCy/transformers)
+10. Sistem deteksi objek real-time dengan YOLO
+11. Analisis sentimen ulasan produk dengan deep learning
+12. Prediksi penjualan menggunakan time series forecasting (ARIMA)
+13. Sistem klasifikasi teks berita otomatis (kategori)
+14. Deteksi anomali transaksi keuangan (fraud detection)
+15. Sistem rekomendasi musik berbasis machine learning
+16. Segmentasi pelanggan dengan algoritma clustering (K-Means)
+17. Prediksi kelulusan mahasiswa menggunakan decision tree
+18. Sistem OCR (Optical Character Recognition) untuk scan dokumen
+19. Analisis jaringan sosial (social network analysis) dengan NetworkX
+20. Membuat REST API untuk sistem manajemen data (Flask/FastAPI)
+21. Sistem autentikasi & otorisasi dengan JWT pada API
+22. Deploy model machine learning ke web app (Flask + model.pkl)
+23. Sistem microservices sederhana dengan Python & Docker
+24. Dashboard interaktif data bisnis dengan Streamlit/Dash
+25. Sistem rekomendasi berbasis AI untuk e-commerce
+26. Pipeline ETL (Extract, Transform, Load) otomatis dengan Python
+27. Sistem monitoring server real-time dengan Python
+28. Deteksi deepfake sederhana menggunakan model CNN
+29. Sistem prediksi cuaca ekstrem dengan data satelit
+30. Optimasi rute pengiriman barang (Traveling Salesman Problem)
+31. Sistem trading otomatis (algorithmic trading) sederhana
+32. Membangun API Machine Learning dengan FastAPI + Docker + CI/CD
+33. Sistem manajemen big data sederhana dengan PySpark
+34. Analisis prediktif risiko kredit (credit scoring) dengan ML
+
+> **Note:** The titles are project ideas and learning exercises. Some advanced case studies may require external APIs, datasets, third-party services, or additional Python libraries. Check each project's instructions and usage requirements before running it.
+
+---
+
 ## 📂 Repository Structure
 
 ```text
